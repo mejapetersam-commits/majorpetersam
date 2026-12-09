@@ -58,30 +58,6 @@ function Portfolio() {
               </article>
             ))}
           </div>
-          <div className="mt-20 flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Portraits</p>
-              <h2 className="mt-2 font-display text-3xl md:text-4xl">
-                Professional profile
-              </h2>
-            </div>
-            <Link to="/media-kit" className="inline-flex items-center gap-2 text-sm font-semibold">
-              Media kit <ArrowUpRight className="h-4 w-4" />
-            </Link>
-          </div>
-          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {photos.map((photo) => (
-              <img
-                key={photo.src}
-                src={photo.src}
-                alt={photo.alt}
-                width={photo.w}
-                height={photo.h}
-                loading="lazy"
-                className="h-[420px] w-full rounded-2xl border border-border object-cover object-top"
-              />
-            ))}
-          </div>
         </section>
         <section className="bg-[var(--navy)] px-6 py-16 text-white md:px-8">
           <div className="mx-auto flex max-w-7xl flex-col gap-5 md:flex-row md:items-center md:justify-between">
