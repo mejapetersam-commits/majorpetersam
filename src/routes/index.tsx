@@ -34,16 +34,16 @@ export const Route = createFileRoute("/")({
 });
 
 const pillars = [
-  { icon: Mic2, title: "Voice & media", text: "Give your message a voice people remember." },
+  { icon: Mic2, title: "Voice & media", text: "Distinctive voice for brand messages." },
   {
     icon: MessagesSquare,
     title: "Hosting & moderation",
-    text: "Make every room and conversation count.",
+    text: "Focused hosting and purposeful discussion.",
   },
   {
     icon: AudioLines,
     title: "Communication",
-    text: "Help people communicate with clarity and confidence.",
+    text: "Practical communication that improves performance.",
   },
 ];
 
@@ -63,11 +63,10 @@ function Home() {
               </p>
               <h1 className="mt-6 font-display text-5xl font-semibold leading-[1.04] tracking-tight sm:text-6xl md:text-7xl">
                 The voice, presence and connection behind{" "}
-                <span className="text-[var(--gold)]">powerful communication.</span>
+                <span className="text-[var(--gold)]">Clear message. Strong delivery.</span>
               </h1>
               <p className="mt-7 max-w-xl text-base leading-8 text-white/70 md:text-lg">
-                I help brands and organisations connect with people through voice, live experiences
-                and purposeful conversations.
+                I work across commercial voice, corporate hosting, panel moderation and communication development.
               </p>
               <div className="mt-9 flex flex-wrap gap-3">
                 <Link
@@ -107,8 +106,8 @@ function Home() {
                 />
               </div>
               <div className="absolute -bottom-5 -left-4 max-w-[230px] rounded-2xl border border-white/10 bg-[oklch(0.19_0.04_265/0.95)] p-4 shadow-xl backdrop-blur">
-                <p className="font-display text-xl text-[var(--gold)]">Clarity in every word.</p>
-                <p className="mt-1 text-xs leading-5 text-white/60">Connection in every room.</p>
+                <p className="font-display text-xl text-[var(--gold)]">Clear message.</p>
+                <p className="mt-1 text-xs leading-5 text-white/60">Confident delivery.</p>
               </div>
             </div>
           </div>
@@ -121,20 +120,18 @@ function Home() {
                 A communication-first approach
               </p>
               <h2 className="mt-4 font-display text-4xl leading-tight md:text-5xl">
-                Good communication moves people.
+                Communication with impact.
               </h2>
             </div>
             <div>
               <p className="font-editorial text-[1.65rem] font-medium leading-[1.45] tracking-[-0.015em] text-muted-foreground md:text-[1.9rem]">
-                The right words matter. So does the way they are delivered, the room they enter and
-                the people they bring together. My work sits at that intersection: helping messages
-                land, conversations flow and experiences feel intentional.
+                I help brands and organisations deliver clear messages, engage audiences and create effective live experiences.
               </p>
               <Link
                 to="/about"
                 className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-foreground hover:text-[var(--gold-foreground)]"
               >
-                More about my approach <ArrowRight className="h-4 w-4" />
+                About Major <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
           </div>
@@ -164,7 +161,7 @@ function Home() {
                 <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--gold-foreground)]">
                   What I do
                 </p>
-                <h2 className="mt-3 font-display text-4xl md:text-5xl">Communication in action.</h2>
+                <h2 className="mt-3 font-display text-4xl md:text-5xl">Services</h2>
               </div>
               <Link to="/services" className="inline-flex items-center gap-2 text-sm font-semibold">
                 Explore all services <ArrowUpRight className="h-4 w-4" />
@@ -212,12 +209,10 @@ function Home() {
               Selected experience
             </p>
             <h2 className="mt-4 font-display text-4xl leading-tight md:text-5xl">
-              A message deserves more than delivery. It deserves intention.
+              Selected work.
             </h2>
             <p className="mt-6 text-base leading-8 text-muted-foreground">
-              From commercial voice projects and brand campaigns to property marketing and
-              communication development, I bring a considered approach to how messages are shaped
-              and experienced.
+              Selected projects across commercial voice, brand advertising and on-camera work.
             </p>
             <div className="mt-8 space-y-5">
               {selectedWork.map((work) => (
@@ -244,20 +239,20 @@ function Home() {
             <div className="max-w-3xl">
               <Sparkles className="h-6 w-6 text-[var(--gold)]" />
               <p className="mt-6 text-xs font-semibold uppercase tracking-[0.22em] text-[var(--gold)]">
-                Let's make the message matter
+                Bookings & collaborations
               </p>
               <h2 className="mt-4 font-display text-4xl leading-tight md:text-6xl">
-                Have something important to say?
+                Have a project in mind?
               </h2>
               <p className="mt-5 max-w-xl text-base leading-7 text-white/60">
-                Let's shape the right voice, conversation or experience around it.
+                Tell me what you need and what success looks like.
               </p>
             </div>
             <Link
               to="/contact"
               className="inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-[var(--gold)] px-7 py-4 text-sm font-semibold text-[var(--gold-foreground)] transition hover:-translate-y-0.5"
             >
-              Start a conversation <ArrowUpRight className="h-4 w-4" />
+              Make an enquiry <ArrowUpRight className="h-4 w-4" />
             </Link>
           </div>
         </section>
