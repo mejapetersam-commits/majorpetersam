@@ -1,246 +1,52 @@
-# Major Voice & Presence
+# Major Petersam — Personal Brand Website
 
-For Major Petersam, your landing page should do one thing exceptionally well:
+A communication-led personal website for Major Petersam, built with **TanStack Start, React, TypeScript, Vite and Tailwind CSS**.
 
-Turn visitors into inquiries, bookings, or partnerships.
+## Positioning
 
-Many personal brands make the mistake of trying to be a CV, portfolio, blog, podcast hub, and company website all at once. Your landing page should focus on positioning you as a communication expert and getting people to contact you.
+The site presents Major Petersam as a communication and media professional working across:
+- Corporate hosting
+- Panel moderation
+- Commercial voice and media
+- Communication training and facilitation
 
-Landing Page Structure
+The Big Voice Ltd is presented as a separate event and production solutions business.
 
-1. Hero Section (Above the Fold)
+## Routes
 
-Headline:
-
-> Lighting the world with optimism and connection, one voice at a time.
-
-Subheadline:
-
-> Voice Artist | Corporate MC | Global Moderator | Learning & Development Trainer | Communication Consultant
-
-Call-to-Action Buttons
-
-Book Major
-
-View Portfolio
-
-Let's Talk
-
-Hero Image Use a professional photo:
-
-Holding a microphone
-
-On stage moderating
-
-In a radio or podcast setting
-
----
-
-2. Who Is Major Petersam?
-
-Short story, not a full biography.
-
-Example:
-
-> I'm Major Petersam, a communication professional with experience spanning voiceover, broadcasting, corporate events, learning and development, and executive support. My mission is simple: help organizations connect, communicate, and create memorable experiences through the power of voice and human connection.
-
----
-
-3. Services
-
-Create service cards.
-
-🎙 Voiceover Services
-
-Commercials, corporate narration, IVR, e-learning, documentaries.
-
-🎤 Corporate MC
-
-Conferences, awards, launches, company events.
-
-🌍 Global Panel Moderation
-
-Professional moderation for discussions, summits, and thought-leadership events.
-
-📚 Learning & Development
-
-Training delivery, facilitation, onboarding programs, communication workshops.
-
-🗣 Communication Consulting
-
-Helping teams improve communication, presentation, customer experience, and engagement.
-
----
-
-4. Why Work With Me?
-
-Use numbers if possible.
-
-Example:
-
-6+ years communication experience
-
-TV, Radio & Podcast Background
-
-Corporate Event Experience
-
-Learning & Development Expertise
-
-Trusted by local and international clients
-
----
-
-5. Portfolio Showcase
-
-Here, use images from my socials, i.e.,. Instagram: https://www.instagram.com/majorpetersam/
-
-Include:
-
-Voiceover samples: Use samples from (Our work section, https://thebigvoicelimited.lovable.app/services/voice-audio) 
-
-Event photos
-
-Podcast clips
-
-Moderation highlights
-
-Training photos
-
-Keep it visual.
-
----
-
-6. Testimonials
-
-Add 3–5 strong testimonials.
-
-Example:
-
-> "Major brought energy, professionalism, and audience engagement that transformed our event."
-
----
-
-7. Brands & Clients
-
-Display logos of organizations you've worked with.
-
-Even if you only have a few, this section builds trust instantly.
-
----
-
-8. Let's Work Together
-
-Simple contact form:
-
-Name
-
-Company
-
-Email
-
-Phone
-
-Project Details
-
-Plus:
-
-LinkedIn: https://www.linkedin.com/in/meja-petersam-mutundu-840b82b8/
-
-Instagram: https://www.instagram.com/majorpetersam/
-
-TikTok: https://www.tiktok.com/@major.petersam?_r=1&_t=ZS-96qyU2OTyPy
-
-Email: mejapetersam@gmail.com
-
-WhatsApp: +254717003755
-
----
-
-9. Final CTA
-
-Large section before footer:
-
-> Need a voice, moderator, trainer, or communication partner?
-
-Button: Book Major Petersam
-
----
-
-Recommended Color Palette
-
-Since your brand revolves around voice, leadership, and optimism:
-
-Deep Navy (#0F172A)
-
-Gold (#F59E0B)
-
-White (#FFFFFF)
-
-Light Gray (#F8FAFC)
-
-This combination feels premium and corporate.
-
----
-
-Navigation Menu
-
-Home
-
-About
-
-Services
-
-Portfolio
-
-Testimonials
-
-Contact
-
----
-
-Domain Suggestions
-
-If available:
-
-majorpetersam.com
-
-majorpetersam.co.ke
-
-petersammajor.com
-
-majorpetersam.africa
-
-One challenge to consider
-
-A landing page that says Voice Artist, MC, Moderator, Trainer, Consultant, Podcast Host, Radio Personality can dilute your positioning. Visitors may not know what to hire you for.
-
-A stronger positioning is:
-
-> Communication Consultant powered by voice, facilitation, and audience engagement.
-
-Then your voiceover, MC, moderation, and training services become supporting offers rather than competing identities.
-
-That positioning aligns with your long-term goal of becoming a communication consultant while still monetizing all your existing skills.
-
-This project was built with [Lovable](https://lovable.dev).
-
-**Live app**: https://majorpetersam.lovable.app
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/5f842399-66db-4650-bc17-226af886d4ef).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+- `/` — Home and brand positioning
+- `/about` — Professional story and approach
+- `/services` — Service descriptions and enquiry links
+- `/portfolio` — Selected work and approved portrait photography
+- `/media-kit` — Short and extended biography, portrait and downloadable short bio
+- `/contact` — Enquiry form with email handoff and direct contact links
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Requirements: Bun (lockfile is `bun.lock`).
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+```bash
+bun install
+bun run dev
+bun run lint
+bun run build
 ```
+
+The build script runs `vite build` followed by `scripts/vercel-output.mjs`. The latter assembles the Vercel Build Output API layout when building on Vercel; preserve it.
+
+## Content updates
+
+- Service descriptions, selected work, client names and biography copy live in `src/lib/content.ts`.
+- Approved photography lives in `src/assets/`.
+- The downloadable short biography lives in `public/major-petersam-bio.txt`.
+- Navigation is maintained in `src/components/SiteHeader.tsx`.
+
+Only publish client names, project descriptions, testimonials, footage and logos that have been verified and are approved for public use. The portfolio intentionally does not fabricate testimonials or claim that a showreel exists until approved audio/video assets are supplied.
+
+## Enquiries
+
+The contact form prepares an email using the visitor's default email application. It does not store submissions on a server. WhatsApp and email remain available as direct alternatives.
+
+## Deployment
+
+The project is connected to Vercel through Git. Pushes to the configured production branch trigger production deployment; non-production branches can be used for preview deployments. Keep the existing Vercel project settings and deployment output script intact.
