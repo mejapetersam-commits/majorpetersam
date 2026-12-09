@@ -63,8 +63,7 @@ function Home() {
                 Voice · Hosting · Communication
               </p>
               <h1 className="mt-6 font-display text-5xl font-semibold leading-[1.04] tracking-tight sm:text-6xl md:text-7xl">
-                The voice, presence and connection behind{" "}
-                <span className="text-[var(--gold)]">Clear message. Strong delivery.</span>
+                Communication that moves people.
               </h1>
               <p className="mt-7 max-w-xl text-base leading-8 text-white/70 md:text-lg">
                 I work across commercial voice, corporate hosting, panel moderation and
@@ -106,10 +105,6 @@ function Home() {
                   fetchPriority="high"
                   className="h-[480px] w-full object-cover object-top sm:h-[580px] md:h-[650px]"
                 />
-              </div>
-              <div className="absolute -bottom-5 -left-4 max-w-[230px] rounded-2xl border border-white/10 bg-[oklch(0.19_0.04_265/0.95)] p-4 shadow-xl backdrop-blur">
-                <p className="font-display text-xl text-[var(--gold)]">Clear message.</p>
-                <p className="mt-1 text-xs leading-5 text-white/60">Confident delivery.</p>
               </div>
             </div>
           </div>
