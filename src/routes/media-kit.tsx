@@ -27,14 +27,13 @@ function MediaKit() {
         <section className="bg-[var(--navy)] text-white">
           <div className="mx-auto max-w-7xl px-6 py-16 md:px-8 md:py-24">
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[var(--gold)]">
-              Media & booking resources
+              Media kit
             </p>
             <h1 className="mt-5 max-w-4xl font-display text-5xl leading-tight md:text-7xl">
-              A quick introduction to Major Petersam.
+              Profile and booking information.
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-8 text-white/65">
-              A concise profile for event organisers, agencies, producers and organisations
-              considering a collaboration.
+              Biography and service information for event organisers, agencies and producers.
             </p>
           </div>
         </section>
@@ -74,7 +73,7 @@ function MediaKit() {
             <p className="mt-4 text-sm leading-8 text-muted-foreground">{longBio}</p>
             <div className="mt-10 border-t border-border pt-8">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-                Areas of work
+                Available for
               </p>
               <div className="mt-4 flex flex-wrap gap-2">
                 {[
