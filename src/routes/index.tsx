@@ -43,7 +43,7 @@ const pillars = [
   },
   {
     icon: AudioLines,
-    title: "Communication",
+    title: "Team Communication",
     text: "Practical communication that improves performance.",
   },
 ];
