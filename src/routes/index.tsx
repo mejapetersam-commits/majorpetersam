@@ -125,7 +125,7 @@ function Home() {
               </h2>
             </div>
             <div>
-              <p className="text-lg leading-8 text-muted-foreground">
+              <p className="font-editorial text-[1.65rem] font-medium leading-[1.45] tracking-[-0.015em] text-muted-foreground md:text-[1.9rem]">
                 The right words matter. So does the way they are delivered, the room they enter and
                 the people they bring together. My work sits at that intersection: helping messages
                 land, conversations flow and experiences feel intentional.
