@@ -5,6 +5,7 @@ A communication-led personal website for Major Petersam, built with **TanStack S
 ## Positioning
 
 The site presents Major Petersam as a communication and media professional working across:
+
 - Corporate hosting
 - Panel moderation
 - Commercial voice and media

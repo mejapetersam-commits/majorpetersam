@@ -4,7 +4,8 @@ export const services = [
     title: "Corporate Hosting",
     eyebrow: "Live experiences",
     desc: "Conferences, launches, corporate celebrations and brand events, hosted with clarity, energy and control.",
-    outcome: "A room that feels connected, a programme that flows, and an audience that stays engaged.",
+    outcome:
+      "A room that feels connected, a programme that flows, and an audience that stays engaged.",
   },
   {
     number: "02",
@@ -25,7 +26,8 @@ export const services = [
     title: "Communication",
     eyebrow: "People & performance",
     desc: "Communication training, facilitation and practical support that help teams express ideas with confidence.",
-    outcome: "Clearer communication, stronger interactions and less friction between intent and action.",
+    outcome:
+      "Clearer communication, stronger interactions and less friction between intent and action.",
   },
 ];
 
@@ -35,19 +37,22 @@ export const selectedWork = [
   {
     category: "Voice & advertising",
     title: "Commercial and radio campaigns",
-    description: "Voice work across brand advertising and commercial audio, including projects associated with Samsung, Britam and M-Shwari.",
+    description:
+      "Voice work across brand advertising and commercial audio, including projects associated with Samsung, Britam and M-Shwari.",
     names: ["Samsung", "Britam", "M-Shwari"],
   },
   {
     category: "Real estate & brand presence",
     title: "Property marketing and on-camera presence",
-    description: "Voiceover and appearance work supporting property marketing for Antara Runda and Parkin.",
+    description:
+      "Voiceover and appearance work supporting property marketing for Antara Runda and Parkin.",
     names: ["Antara Runda", "Parkin"],
   },
   {
     category: "Brand representation",
     title: "Campaign and product representation",
-    description: "Modelling work for Dr. Reckeweg Homeopathy, bringing a confident and professional on-camera presence to brand communication.",
+    description:
+      "Modelling work for Dr. Reckeweg Homeopathy, bringing a confident and professional on-camera presence to brand communication.",
     names: ["Dr. Reckeweg Homeopathy"],
   },
 ];

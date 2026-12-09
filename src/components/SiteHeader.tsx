@@ -16,7 +16,9 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-white/10 bg-[oklch(0.16_0.035_265/0.96)] text-white backdrop-blur-xl">
       <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 md:px-8">
         <Link to="/" className="group flex items-center gap-3" onClick={() => setOpen(false)}>
-          <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--gold)]/70 font-display text-lg text-[var(--gold)]">M</span>
+          <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--gold)]/70 font-display text-lg text-[var(--gold)]">
+            M
+          </span>
           <span className="font-display text-lg tracking-tight md:text-xl">Major Petersam</span>
         </Link>
         <nav className="hidden items-center gap-8 text-sm md:flex">
@@ -50,11 +52,20 @@ export function SiteHeader() {
         <div className="border-t border-white/10 bg-[oklch(0.16_0.035_265)] px-5 py-5 md:hidden">
           <nav className="flex flex-col gap-4">
             {nav.map((item) => (
-              <Link key={item.to} to={item.to} onClick={() => setOpen(false)} className="py-1 text-sm text-white/80">
+              <Link
+                key={item.to}
+                to={item.to}
+                onClick={() => setOpen(false)}
+                className="py-1 text-sm text-white/80"
+              >
                 {item.label}
               </Link>
             ))}
-            <Link to="/contact" onClick={() => setOpen(false)} className="mt-2 rounded-full bg-[var(--gold)] px-5 py-3 text-center text-sm font-semibold text-[var(--gold-foreground)]">
+            <Link
+              to="/contact"
+              onClick={() => setOpen(false)}
+              className="mt-2 rounded-full bg-[var(--gold)] px-5 py-3 text-center text-sm font-semibold text-[var(--gold-foreground)]"
+            >
               Start a conversation
             </Link>
           </nav>
