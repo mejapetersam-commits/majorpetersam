@@ -1,61 +1,63 @@
 import { useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { Menu, X, ArrowRight } from "lucide-react";
+import { ArrowUpRight, Menu, X } from "lucide-react";
 
 const nav = [
-  { label: "Home", to: "/" },
   { label: "About", to: "/about" },
   { label: "Services", to: "/services" },
   { label: "Portfolio", to: "/portfolio" },
-  { label: "Contact", to: "/contact" },
+  { label: "Media kit", to: "/media-kit" },
 ];
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 backdrop-blur-md bg-[oklch(0.21_0.05_265/0.92)] text-primary-foreground border-b border-white/5">
-      <div className="mx-auto max-w-7xl px-6 h-16 flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-2 font-display text-xl">
-          Major Petersam
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-[oklch(0.16_0.035_265/0.96)] text-white backdrop-blur-xl">
+      <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 md:px-8">
+        <Link to="/" className="group flex items-center gap-3" onClick={() => setOpen(false)}>
+          <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--gold)]/70 font-display text-lg text-[var(--gold)]">M</span>
+          <span className="font-display text-lg tracking-tight md:text-xl">Major Petersam</span>
         </Link>
-        <nav className="hidden md:flex items-center gap-8 text-sm">
-          {nav.map((n) => (
+        <nav className="hidden items-center gap-8 text-sm md:flex">
+          {nav.map((item) => (
             <Link
-              key={n.to}
-              to={n.to}
-              className="hover:text-[var(--gold)] transition-colors"
+              key={item.to}
+              to={item.to}
+              className="text-white/70 transition-colors hover:text-[var(--gold)]"
               activeProps={{ className: "text-[var(--gold)]" }}
-              activeOptions={{ exact: n.to === "/" }}
             >
-              {n.label}
+              {item.label}
             </Link>
           ))}
         </nav>
         <Link
           to="/contact"
-          className="hidden md:inline-flex items-center gap-2 bg-[var(--gold)] text-[var(--gold-foreground)] px-4 py-2 rounded-md text-sm font-semibold hover:opacity-90 transition"
+          className="hidden items-center gap-2 rounded-full bg-[var(--gold)] px-5 py-3 text-sm font-semibold text-[var(--gold-foreground)] transition hover:-translate-y-0.5 hover:shadow-[var(--shadow-gold)] md:inline-flex"
         >
-          Book Major <ArrowRight className="w-4 h-4" />
+          Start a conversation <ArrowUpRight className="h-4 w-4" />
         </Link>
-        <button className="md:hidden" onClick={() => setOpen((s) => !s)} aria-label="Menu">
+        <button
+          className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 md:hidden"
+          onClick={() => setOpen((value) => !value)}
+          aria-label={open ? "Close navigation" : "Open navigation"}
+          aria-expanded={open}
+        >
           {open ? <X /> : <Menu />}
         </button>
       </div>
       {open && (
-        <div className="md:hidden border-t border-white/5 px-6 py-4 flex flex-col gap-3">
-          {nav.map((n) => (
-            <Link key={n.to} to={n.to} onClick={() => setOpen(false)} className="text-sm">
-              {n.label}
+        <div className="border-t border-white/10 bg-[oklch(0.16_0.035_265)] px-5 py-5 md:hidden">
+          <nav className="flex flex-col gap-4">
+            {nav.map((item) => (
+              <Link key={item.to} to={item.to} onClick={() => setOpen(false)} className="py-1 text-sm text-white/80">
+                {item.label}
+              </Link>
+            ))}
+            <Link to="/contact" onClick={() => setOpen(false)} className="mt-2 rounded-full bg-[var(--gold)] px-5 py-3 text-center text-sm font-semibold text-[var(--gold-foreground)]">
+              Start a conversation
             </Link>
-          ))}
-          <Link
-            to="/contact"
-            onClick={() => setOpen(false)}
-            className="bg-[var(--gold)] text-[var(--gold-foreground)] px-4 py-2 rounded-md text-sm font-semibold text-center"
-          >
-            Book Major
-          </Link>
+          </nav>
         </div>
       )}
     </header>
