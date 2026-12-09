@@ -59,8 +59,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Major Petersam | Communication, Voice & Media" },
       { name: "twitter:description", content: "Voice, presence and connection for brands, organisations and live experiences." },
-      { property: "og:image", content: "https://majorpetersam.vercel.app/og-image.jpg" },
-      { name: "twitter:image", content: "https://majorpetersam.vercel.app/og-image.jpg" },
     ],
     links: [{ rel: "stylesheet", href: appCss }],
   }),
