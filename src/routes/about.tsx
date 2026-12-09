@@ -27,10 +27,10 @@ function About() {
         <section className="bg-[var(--navy)] text-white">
           <div className="mx-auto max-w-7xl px-6 py-16 md:px-8 md:py-24">
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[var(--gold)]">
-              The person behind the voice
+              About Major
             </p>
             <h1 className="mt-5 max-w-4xl font-display text-5xl leading-[1.08] md:text-7xl">
-              Communication is not just what we say. It is what people experience.
+              Communication built around clarity and impact.
             </h1>
           </div>
         </section>
@@ -52,25 +52,20 @@ function About() {
               My approach
             </p>
             <h2 className="mt-4 font-display text-4xl leading-tight md:text-5xl">
-              Clarity, presence and connection.
+              Experience across voice, media and people development.
             </h2>
             <p className="mt-7 text-lg leading-8 text-muted-foreground">{longBio}</p>
-            <p className="mt-6 text-base leading-8 text-muted-foreground">
-              Whether I am behind a microphone, guiding a room or helping a team strengthen the way
-              it communicates, the objective is consistent: make the message clear, make the
-              experience intentional and make the connection meaningful.
-            </p>
             <div className="mt-10 grid gap-4 border-y border-border py-7 sm:grid-cols-2">
               <div>
                 <p className="font-display text-2xl">Voice & media</p>
                 <p className="mt-2 text-sm leading-6 text-muted-foreground">
-                  Broadcasting, commercial voice and brand storytelling.
+                  Broadcasting, commercial voice and presenting.
                 </p>
               </div>
               <div>
                 <p className="font-display text-2xl">People & experiences</p>
                 <p className="mt-2 text-sm leading-6 text-muted-foreground">
-                  Hosting, moderation, facilitation and communication development.
+                  Corporate hosting, panel moderation, facilitation and training.
                 </p>
               </div>
             </div>
