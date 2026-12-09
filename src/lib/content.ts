@@ -22,7 +22,7 @@ export const services = [
   },
   {
     number: "04",
-    title: "Communication",
+    title: "Team Communication",
     eyebrow: "Training & facilitation",
     desc: "Practical training and facilitation that help teams communicate with confidence.",
     outcome: "Clearer interactions and less friction at work.",
