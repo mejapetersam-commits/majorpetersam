@@ -2,32 +2,30 @@ export const services = [
   {
     number: "01",
     title: "Corporate Hosting",
-    eyebrow: "Live experiences",
-    desc: "Conferences, launches, corporate celebrations and brand events, hosted with clarity, energy and control.",
-    outcome:
-      "A room that feels connected, a programme that flows, and an audience that stays engaged.",
+    eyebrow: "Live events",
+    desc: "Hosting for conferences, launches, corporate celebrations and brand events.",
+    outcome: "A well-paced programme and an engaged audience.",
   },
   {
     number: "02",
     title: "Panel Moderation",
-    eyebrow: "Meaningful conversations",
-    desc: "Executive discussions, summits and industry panels shaped around thoughtful questions and purposeful dialogue.",
-    outcome: "Conversations with direction, insight and room for every important perspective.",
+    eyebrow: "Expert conversations",
+    desc: "Moderation for executive discussions, summits and industry panels.",
+    outcome: "Focused discussion, clear takeaways and balanced participation.",
   },
   {
     number: "03",
     title: "Voice & Media",
-    eyebrow: "Brand storytelling",
-    desc: "Commercial voiceovers, radio advertising, promos and presenting for brands that need a clear, distinctive voice.",
-    outcome: "Brand messages delivered with the right tone, character and intention.",
+    eyebrow: "Commercial voice",
+    desc: "Voiceovers, radio advertising, promos and presenting for brands.",
+    outcome: "A distinctive delivery that fits the brand and message.",
   },
   {
     number: "04",
-    title: "Communication",
-    eyebrow: "People & performance",
-    desc: "Communication training, facilitation and practical support that help teams express ideas with confidence.",
-    outcome:
-      "Clearer communication, stronger interactions and less friction between intent and action.",
+    title: "Team Communication",
+    eyebrow: "Training & facilitation",
+    desc: "Practical training and facilitation that help teams communicate with confidence.",
+    outcome: "Clearer interactions and less friction at work.",
   },
 ];
 
@@ -38,21 +36,20 @@ export const selectedWork = [
     category: "Voice & advertising",
     title: "Commercial and radio campaigns",
     description:
-      "Voice work across brand advertising and commercial audio, including projects associated with Samsung, Britam and M-Shwari.",
+      "Commercial voice work for brand advertising and radio, including projects associated with Samsung, Britam and M-Shwari.",
     names: ["Samsung", "Britam", "M-Shwari"],
   },
   {
-    category: "Real estate & brand presence",
-    title: "Property marketing and on-camera presence",
+    category: "Property marketing",
+    title: "Voiceover and on-camera work",
     description:
-      "Voiceover and appearance work supporting property marketing for Antara Runda and Parkin.",
+      "Voiceover and appearance work for property marketing projects with Antara Runda and Parkin.",
     names: ["Antara Runda", "Parkin"],
   },
   {
     category: "Brand representation",
-    title: "Campaign and product representation",
-    description:
-      "Modelling work for Dr. Reckeweg Homeopathy, bringing a confident and professional on-camera presence to brand communication.",
+    title: "Product and campaign representation",
+    description: "On-camera modelling for Dr. Reckeweg Homeopathy.",
     names: ["Dr. Reckeweg Homeopathy"],
   },
 ];
@@ -65,7 +62,7 @@ export const socialLinks = {
 };
 
 export const shortBio =
-  "Major Petersam is a communication and media professional working across voice, presenting, corporate hosting, panel moderation and communication development. He brings a communication-first approach to live experiences and brand storytelling, helping organisations connect with audiences through clarity, presence and purposeful engagement.";
+  "Major Petersam is a communication and media professional working across commercial voice, presenting, corporate hosting, panel moderation and communication training. He helps brands and organisations deliver clear messages and engage audiences.";
 
 export const longBio =
-  "Major Petersam is a communication and media professional whose work brings together broadcasting, commercial voice, live hosting, panel moderation and learning and development. With more than six years of experience across media, customer experience and professional development environments, he understands communication from both the audience-facing and operational sides. His approach is grounded in clarity, preparation and connection: helping brands express their message with intention, helping conversations move somewhere meaningful, and helping audiences feel included in the experience. His work spans commercial voice projects, brand campaigns, corporate-facing engagements and communication development.";
+  "Major Petersam is a communication and media professional with more than six years of experience across broadcasting, commercial voice, customer experience and learning and development. His work includes commercial campaigns, corporate hosting, panel moderation and communication training. This mix of on-air and operational experience helps him prepare effectively, manage live conversations and communicate with different audiences.";

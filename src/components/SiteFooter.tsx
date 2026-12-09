@@ -10,7 +10,7 @@ export function SiteFooter() {
           <div>
             <p className="font-display text-2xl">Major Petersam</p>
             <p className="mt-3 max-w-sm text-sm leading-7 text-white/55">
-              Voice, presence and connection for brands, organisations and live experiences.
+              Commercial voice, corporate hosting and communication services.
             </p>
           </div>
           <div>
@@ -74,7 +74,7 @@ export function SiteFooter() {
         </div>
         <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">
           <span>© {new Date().getFullYear()} Major Petersam. All rights reserved.</span>
-          <span>Communication with clarity. Connection with purpose.</span>
+          <span>Voice · Hosting · Communication</span>
         </div>
         <div className="mt-6 border-t border-white/10 pt-5 text-xs text-white/35">
           <span>The Big Voice Ltd</span>

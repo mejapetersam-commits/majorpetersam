@@ -51,8 +51,7 @@ function Contact() {
               Let's make the next conversation count.
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-8 text-white/65">
-              Share a little about what you're planning. I'll get back to you to discuss the brief,
-              expectations and next steps.
+              Tell me about the engagement, timeline and what you need.
             </p>
           </div>
         </section>
@@ -152,8 +151,7 @@ function Contact() {
               </p>
               <h2 className="mt-3 font-display text-3xl">Prefer a direct conversation?</h2>
               <p className="mt-3 text-sm leading-7 text-muted-foreground">
-                Reach out through your preferred channel. For booking requests, include the date,
-                location and a short description of the engagement.
+                For bookings, include the date, location and a short description of the engagement.
               </p>
             </div>
             <a
