@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowUpRight, Instagram, Linkedin, Mail, MessageCircle, Phone } from "lucide-react";
+import { ArrowUpRight, Instagram, Linkedin, Mail, MessageCircle } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { socialLinks } from "@/lib/content";
