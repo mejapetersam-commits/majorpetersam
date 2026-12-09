@@ -35,13 +35,12 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: { error: unknown; reset: () => void }) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
     reportLovableError(error, { boundary: "tanstack_root_error_component" });
   }, [error]);
-
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
@@ -78,41 +77,28 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Major Petersam" },
+      { title: "Major Petersam | Communication, Voice & Media" },
       {
         name: "description",
-        content: "Corporate MC, panel moderator and voice artist for leading brands.",
+        content:
+          "Major Petersam is a communication and media professional working across corporate hosting, panel moderation, commercial voice and communication development.",
       },
       { name: "author", content: "Major Petersam" },
-      { property: "og:title", content: "Major Petersam" },
+      { property: "og:title", content: "Major Petersam | Communication, Voice & Media" },
       {
         property: "og:description",
-        content: "Corporate MC, panel moderator and voice artist for leading brands.",
+        content: "Voice, presence and connection for brands, organisations and live experiences.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:title", content: "Major Petersam" },
+      { property: "og:url", content: "https://majorpetersam.vercel.app/" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Major Petersam | Communication, Voice & Media" },
       {
         name: "twitter:description",
-        content: "Corporate MC, panel moderator and voice artist for leading brands.",
-      },
-      {
-        property: "og:image",
-        content:
-          "https://storage.googleapis.com/gpt-engineer-file-uploads/liP67DF1XhXe030JbY4ZOQyM4ZH2/social-images/social-1780491942089-WhatsApp_Image_2026-06-03_at_05.32.32.webp",
-      },
-      {
-        name: "twitter:image",
-        content:
-          "https://storage.googleapis.com/gpt-engineer-file-uploads/liP67DF1XhXe030JbY4ZOQyM4ZH2/social-images/social-1780491942089-WhatsApp_Image_2026-06-03_at_05.32.32.webp",
+        content: "Voice, presence and connection for brands, organisations and live experiences.",
       },
     ],
-    links: [
-      {
-        rel: "stylesheet",
-        href: appCss,
-      },
-    ],
+    links: [{ rel: "stylesheet", href: appCss }],
   }),
   shellComponent: RootShell,
   component: RootComponent,
@@ -136,10 +122,8 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
-
   return (
     <QueryClientProvider client={queryClient}>
-      {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
       <Toaster richColors position="top-right" />
     </QueryClientProvider>
