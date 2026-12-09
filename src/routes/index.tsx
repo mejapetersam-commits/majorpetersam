@@ -26,7 +26,8 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "Major Petersam | Communication, Voice & Media" },
       {
         property: "og:description",
-        content: "Commercial voice, corporate hosting, panel moderation and communication training.",
+        content:
+          "Commercial voice, corporate hosting, panel moderation and communication training.",
       },
     ],
   }),
@@ -66,7 +67,8 @@ function Home() {
                 <span className="text-[var(--gold)]">Clear message. Strong delivery.</span>
               </h1>
               <p className="mt-7 max-w-xl text-base leading-8 text-white/70 md:text-lg">
-                I work across commercial voice, corporate hosting, panel moderation and communication development.
+                I work across commercial voice, corporate hosting, panel moderation and
+                communication development.
               </p>
               <div className="mt-9 flex flex-wrap gap-3">
                 <Link
@@ -125,7 +127,8 @@ function Home() {
             </div>
             <div>
               <p className="font-editorial text-[1.65rem] font-medium leading-[1.45] tracking-[-0.015em] text-muted-foreground md:text-[1.9rem]">
-                I help brands and organisations deliver clear messages, engage audiences and create effective live experiences.
+                I help brands and organisations deliver clear messages, engage audiences and create
+                effective live experiences.
               </p>
               <Link
                 to="/about"
@@ -208,9 +211,7 @@ function Home() {
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--gold-foreground)]">
               Selected experience
             </p>
-            <h2 className="mt-4 font-display text-4xl leading-tight md:text-5xl">
-              Selected work.
-            </h2>
+            <h2 className="mt-4 font-display text-4xl leading-tight md:text-5xl">Selected work.</h2>
             <p className="mt-6 text-base leading-8 text-muted-foreground">
               Selected projects across commercial voice, brand advertising and on-camera work.
             </p>

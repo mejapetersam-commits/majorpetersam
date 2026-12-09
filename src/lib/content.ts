@@ -42,7 +42,8 @@ export const selectedWork = [
   {
     category: "Property marketing",
     title: "Voiceover and on-camera work",
-    description: "Voiceover and appearance work for property marketing projects with Antara Runda and Parkin.",
+    description:
+      "Voiceover and appearance work for property marketing projects with Antara Runda and Parkin.",
     names: ["Antara Runda", "Parkin"],
   },
   {
