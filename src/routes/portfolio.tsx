@@ -38,7 +38,7 @@ function Portfolio() {
         </section>
         <section className="mx-auto max-w-7xl px-6 py-14 md:px-8 md:py-20">
           <div className="grid gap-5 md:grid-cols-3">
-            {selectedWork.map((work, index) => (
+            {selectedWork.map((work) => (
               <article key={work.title} className="rounded-2xl border border-border bg-card p-7">
                 <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
                   {work.category}
