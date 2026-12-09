@@ -2,16 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import blue from "@/assets/major-blue.jpg";
-import chair from "@/assets/major-chair.jpg";
-import bomber from "@/assets/major-bomber.jpg";
 import { selectedWork } from "@/lib/content";
-
-const photos = [
-  { src: blue, w: 1000, h: 1500, alt: "Major Petersam in a blue suit" },
-  { src: chair, w: 1006, h: 1344, alt: "Major Petersam seated in a professional portrait" },
-  { src: bomber, w: 1062, h: 1246, alt: "Major Petersam in a smart casual portrait" },
-];
 
 export const Route = createFileRoute("/portfolio")({
   head: () => ({
@@ -38,11 +29,10 @@ function Portfolio() {
               Selected work & experience
             </p>
             <h1 className="mt-5 max-w-4xl font-display text-5xl leading-tight md:text-7xl">
-              A body of work built around voice, presence and connection.
+              Selected brand, voice and media work.
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-8 text-white/65">
-              A selection of brand and communication engagements. More audio and event footage will
-              be added as approved media is prepared.
+              Selected projects across commercial voice, advertising and brand representation.
             </p>
           </div>
         </section>
@@ -51,7 +41,7 @@ function Portfolio() {
             {selectedWork.map((work, index) => (
               <article key={work.title} className="rounded-2xl border border-border bg-card p-7">
                 <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
-                  0{index + 1} · {work.category}
+                  {work.category}
                 </p>
                 <h2 className="mt-6 font-display text-2xl">{work.title}</h2>
                 <p className="mt-4 text-sm leading-7 text-muted-foreground">{work.description}</p>
@@ -72,7 +62,7 @@ function Portfolio() {
             <div>
               <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Portraits</p>
               <h2 className="mt-2 font-display text-3xl md:text-4xl">
-                Meet the person behind the work.
+                Professional profile
               </h2>
             </div>
             <Link to="/media-kit" className="inline-flex items-center gap-2 text-sm font-semibold">
@@ -97,17 +87,17 @@ function Portfolio() {
           <div className="mx-auto flex max-w-7xl flex-col gap-5 md:flex-row md:items-center md:justify-between">
             <div>
               <h2 className="font-display text-3xl md:text-4xl">
-                Have a project that needs a voice?
+                Need a voice for your next project?
               </h2>
               <p className="mt-2 text-sm text-white/60">
-                Let's discuss the brief and the outcome you're looking for.
+                Share the brief, audience and intended outcome.
               </p>
             </div>
             <Link
               to="/contact"
               className="inline-flex items-center gap-2 self-start rounded-full bg-[var(--gold)] px-6 py-3 text-sm font-semibold text-[var(--gold-foreground)]"
             >
-              Discuss a project <ArrowUpRight className="h-4 w-4" />
+              Make an enquiry <ArrowUpRight className="h-4 w-4" />
             </Link>
           </div>
         </section>
