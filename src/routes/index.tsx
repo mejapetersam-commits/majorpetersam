@@ -211,7 +211,7 @@ function Home() {
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--gold-foreground)]">
               Selected experience
             </p>
-            <h2 className="mt-4 font-display text-4xl leading-tight md:text-5xl">Selected work.</h2>
+            <h2 className="mt-4 font-display text-4xl leading-tight md:text-5xl">Selected projects.</h2>
             <p className="mt-6 text-base leading-8 text-muted-foreground">
               Selected projects across commercial voice, brand advertising and on-camera work.
             </p>
