@@ -29,11 +29,10 @@ function Services() {
               Services
             </p>
             <h1 className="mt-5 max-w-4xl font-display text-5xl leading-tight md:text-7xl">
-              Communication that connects people to what matters.
+              Clear communication. Stronger engagement.
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-8 text-white/65">
-              From the first word in a campaign to the final moment of a live event, every
-              engagement is an opportunity to make communication more effective.
+              Practical communication services for brands, organisations and live events.
             </p>
           </div>
         </section>
@@ -62,7 +61,7 @@ function Services() {
                     to="/contact"
                     className="mt-5 inline-flex items-center gap-2 text-sm font-semibold"
                   >
-                    Enquire about this service <ArrowUpRight className="h-4 w-4" />
+                    Enquire <ArrowUpRight className="h-4 w-4" />
                   </Link>
                 </div>
               </article>
