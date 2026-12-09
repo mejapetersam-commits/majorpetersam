@@ -26,7 +26,7 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "Major Petersam | Communication, Voice & Media" },
       {
         property: "og:description",
-        content: "Voice, presence and connection for brands, organisations and live experiences.",
+        content: "Commercial voice, corporate hosting, panel moderation and communication training.",
       },
     ],
   }),
@@ -59,7 +59,7 @@ function Home() {
           <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 pb-16 pt-16 md:grid-cols-[1.05fr_0.95fr] md:px-8 md:pb-24 md:pt-24">
             <div className="max-w-2xl">
               <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[var(--gold)]">
-                Communication · Voice · Presence
+                Voice · Hosting · Communication
               </p>
               <h1 className="mt-6 font-display text-5xl font-semibold leading-[1.04] tracking-tight sm:text-6xl md:text-7xl">
                 The voice, presence and connection behind{" "}
@@ -201,7 +201,7 @@ function Home() {
               className="max-h-[560px] w-full rounded-[1.5rem] object-cover object-top"
             />
             <div className="absolute -bottom-5 -right-4 rounded-xl bg-[var(--gold)] px-5 py-4 text-sm font-semibold text-[var(--gold-foreground)]">
-              Voice. Presence. Connection.
+              Voice · Hosting · Training
             </div>
           </div>
           <div>
